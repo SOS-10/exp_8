@@ -76,15 +76,26 @@ Response: Confirmation message
 
 ## Screenshots
 SPRING working
+<img width="1920" height="1080" alt="Screenshot 2026-03-27 054408" src="https://github.com/user-attachments/assets/2722f833-d352-4d56-a321-d7b28d4e3854" />
+
+
 
 GET Request
+<img width="1920" height="1080" alt="Screenshot 2026-03-27 035706" src="https://github.com/user-attachments/assets/3ca47f28-8e7a-40d2-b521-e407a2ca874e" />
 
 
 POST Request
+<img width="1920" height="1080" alt="Screenshot 2026-03-27 042252" src="https://github.com/user-attachments/assets/4870e620-6bf8-4fb3-8df1-3f29188042ff" />
+
+
 
 PUT Request
+<img width="1920" height="1080" alt="Screenshot 2026-03-27 054259" src="https://github.com/user-attachments/assets/c5e64885-e121-44f6-b5cb-8d3837ec3d12" />
+
 
 DELETE Request
+
+<img width="1920" height="1080" alt="Screenshot 2026-03-27 054336" src="https://github.com/user-attachments/assets/06abeaab-d640-4e56-9aa5-c51e9cd8d3b1" />
 
 
 
